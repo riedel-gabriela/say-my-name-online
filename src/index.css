@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #e5e7eb;
+  background-image: url('/SMN_painel.png');
+  background-repeat: repeat;
+  background-size: 150px 150px;
+  background-attachment: fixed;
+  background-position: -15px -15px; /* Crop 10% (15px de 150px) nas margens */
+  min-height: 100vh;
+  color: #333;
+  position: relative;
+}
+
+#root {
+  min-height: 100vh;
+  background: transparent;
+}
